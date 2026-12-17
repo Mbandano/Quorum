@@ -492,7 +492,7 @@ def recalculate(
         plt.semilogy(t_grid/ell0, 1 - F_fft, "g-", label=f"Discrete integral, N={nilt_i}")
         plt.xlim(0, t_max/ell0)
         plt.ylim(1e-3, 1)
-        plt.xlabel("Threshold [dB]")
+        plt.xlabel(r"Threshold $20\,\log_{10}(\ell/\ell_0)$ [dB]")
         plt.ylabel(r"$P(X > t)$")
         plt.legend()
         plt.grid(True, which="both", alpha=0.3)
